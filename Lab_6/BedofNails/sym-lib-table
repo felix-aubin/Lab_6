@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "lib_BofN")(type "KiCad")(uri "${KIPRJMOD}/lib/Symboles/lib_BofN.kicad_sym")(options "")(descr ""))
+)
